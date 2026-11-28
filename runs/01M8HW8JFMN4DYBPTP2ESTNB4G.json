@@ -1,0 +1,783 @@
+{
+  "run_id": "01M8HW8JFMN4DYBPTP2ESTNB4G",
+  "county": "duval",
+  "started_at": "2026-11-28T20:06:36.277Z",
+  "finished_at": "2026-11-28T20:25:19.772Z",
+  "status": "completed_with_errors",
+  "trigger": "schedule",
+  "git_sha": "99872f17883cd56b4865b5db3148f207ecc6cc21",
+  "tracks": [
+    "appraisal",
+    "sales",
+    "geometry",
+    "transit",
+    "water",
+    "places",
+    "businesses",
+    "coj_parcels",
+    "coj_addresses",
+    "contractors",
+    "permits",
+    "pa_detail",
+    "links"
+  ],
+  "window": null,
+  "sources": [
+    {
+      "track": "appraisal",
+      "source_system": "duval_appraiser",
+      "target_table": "parcels",
+      "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Tax%20Roll%20Data%20Files/NAL/2026P/Duval%2026%20Preliminary%20NAL%202026.zip",
+      "artifact_path": null,
+      "artifact_sha256": null,
+      "artifact_etag": null,
+      "artifact_last_modified": null,
+      "artifact_bytes": null,
+      "download_status": null,
+      "rows_staged": 0,
+      "inserted": null,
+      "updated": null,
+      "unchanged": null,
+      "missing_in_source": null,
+      "table_total_after": null,
+      "delta_vs_prev_total": null,
+      "started_at": "2026-11-28T20:06:37.036Z",
+      "finished_at": "2026-11-28T20:06:37.036Z",
+      "status": "failed",
+      "limitations": [
+        "FDOR posts only the current roll type; prior years by email request",
+        "No roof attributes in the bulk roll (ACT_YR_BLT/EFF_YR_BLT used as roof-age proxy)",
+        "Sale fields cover only the roll's current and prior year (2025-2026)"
+      ],
+      "notes": {},
+      "error": "Download failed: HTTP 404 NOT FOUND for https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Tax%20Roll%20Data%20Files/NAL/2026P/Duval%2026%20Preliminary%20NAL%202026.zip"
+    },
+    {
+      "track": "sales",
+      "source_system": "fdor_sdf",
+      "target_table": "sales_history",
+      "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Tax%20Roll%20Data%20Files/SDF/2026P/Duval%2026%20Preliminary%20SDF%202026.zip",
+      "artifact_path": null,
+      "artifact_sha256": null,
+      "artifact_etag": null,
+      "artifact_last_modified": null,
+      "artifact_bytes": null,
+      "download_status": null,
+      "rows_staged": 0,
+      "inserted": null,
+      "updated": null,
+      "unchanged": null,
+      "missing_in_source": null,
+      "table_total_after": null,
+      "delta_vs_prev_total": null,
+      "started_at": "2026-11-28T20:06:37.444Z",
+      "finished_at": "2026-11-28T20:06:37.444Z",
+      "status": "failed",
+      "limitations": [
+        "Sale dates carry year+month only (day unknown; stored as first of month)",
+        "Only 2025-2026 transfers; older tenure comes from the COJ parcels layer (SALESL*)"
+      ],
+      "notes": {},
+      "error": "Download failed: HTTP 404 NOT FOUND for https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Tax%20Roll%20Data%20Files/SDF/2026P/Duval%2026%20Preliminary%20SDF%202026.zip"
+    },
+    {
+      "track": "geometry",
+      "source_system": "fdor_par",
+      "target_table": "parcel_geometry",
+      "source_url": "https://floridarevenue.com/property/dataportal/Documents/PTO%20Data%20Portal/Map%20Data/2026F/2026F%20PAR/duval_2026Ppar.zip",
+      "artifact_path": "geometry/duval_2026ppar.zip",
+      "artifact_sha256": "ba461d7ef298801fe50fd28a880c2504e5afdcaff9384c6bf8521f9556963244",
+      "artifact_etag": "\"{DC343265-01E9-4E74-9894-75E0DA1A24FF},2\"",
+      "artifact_last_modified": "Fri, 07 Aug 2026 12:43:19 GMT",
+      "artifact_bytes": 192382098,
+      "download_status": "unchanged",
+      "rows_staged": 405716,
+      "inserted": 0,
+      "updated": 0,
+      "unchanged": 405716,
+      "missing_in_source": 0,
+      "table_total_after": 405716,
+      "delta_vs_prev_total": 0,
+      "started_at": "2026-11-28T20:06:37.449Z",
+      "finished_at": "2026-11-28T20:06:46.654Z",
+      "status": "completed",
+      "limitations": [
+        "192 MB archive; centroids computed from polygons (not rooftop points)",
+        "Parcels present in NAL but missing from the shapefile get no coordinates"
+      ],
+      "notes": {
+        "shapefile": "duval_2026Ppar.shp",
+        "featureCount": 405716,
+        "sourceCrs": "NAD83(HARN) / Florida East (ftUS) [EPSG:2881]",
+        "readMs": 7256,
+        "parcelsWithCoordinates": 403813,
+        "parcelsTotal": 404023
+      },
+      "error": null
+    },
+    {
+      "track": "transit",
+      "source_system": "jta_gtfs",
+      "target_table": "transit_stops",
+      "source_url": "https://ride.jtafla.com/gtfs-archive/gtfs.zip",
+      "artifact_path": "transit/gtfs.zip",
+      "artifact_sha256": "4a9d9179e86b66b25ccb62734a8396bd5c41773463c64272b5439c9848bcfd76",
+      "artifact_etag": "\"1dd78b118fe740a\"",
+      "artifact_last_modified": "Fri, 20 Nov 2026 05:36:31 GMT",
+      "artifact_bytes": 4861322,
+      "download_status": "unchanged",
+      "rows_staged": 2355,
+      "inserted": 0,
+      "updated": 0,
+      "unchanged": 2355,
+      "missing_in_source": 173,
+      "table_total_after": 2528,
+      "delta_vs_prev_total": 0,
+      "started_at": "2026-11-28T20:06:46.657Z",
+      "finished_at": "2026-11-28T20:07:12.899Z",
+      "status": "completed",
+      "limitations": [
+        "No GTFS-RT; no licence text published",
+        "Walking distance is straight-line (haversine), not network distance"
+      ],
+      "notes": {
+        "routes": 40,
+        "routeTypes": {
+          "bus": 40
+        },
+        "stopsWithoutService": 1,
+        "routesMerge": {
+          "staged": 40,
+          "inserted": 0,
+          "updated": 0,
+          "unchanged": 40,
+          "missingInSource": 6,
+          "totalBefore": 46,
+          "totalAfter": 46
+        },
+        "nearest": {
+          "parcels": 403813,
+          "withNeighbour": 403813,
+          "fallback": 47861
+        }
+      },
+      "error": null
+    },
+    {
+      "track": "water",
+      "source_system": "coj_nhd_hydrography",
+      "target_table": "water_bodies",
+      "source_url": "https://services1.arcgis.com/NXfNVaFp7QMxnE3j/arcgis/rest/services/stjohnsriver/FeatureServer/0",
+      "artifact_path": "water/nhd_h_0307_hu4_gdb.zip",
+      "artifact_sha256": "5c68b47be1628e8d4552880396fb59675ff73a8bc3fd94af02a60f1c60fafa29",
+      "artifact_etag": "\"0e16450c7809c3eac18ad7464e02f309-12\"",
+      "artifact_last_modified": "Sat, 18 Nov 2023 01:48:37 GMT",
+      "artifact_bytes": 97334732,
+      "download_status": "unchanged",
+      "rows_staged": 757,
+      "inserted": 0,
+      "updated": 0,
+      "unchanged": 757,
+      "missing_in_source": 0,
+      "table_total_after": 757,
+      "delta_vs_prev_total": 0,
+      "started_at": "2026-11-28T20:07:12.903Z",
+      "finished_at": "2026-11-28T20:11:26.262Z",
+      "status": "completed",
+      "limitations": [
+        "Water view is a proximity proxy (centroid within 150 m of a mapped shoreline vertex, or parcel bbox within 30 m), not a sightline analysis; distances beyond ~1 km are not computed",
+        "NHD lake/pond polygons below 1 ha and unnamed flowlines are excluded",
+        "Parcel polygons are not stored; the parcel bounding box stands in for the polygon"
+      ],
+      "notes": {
+        "stjohnsriver_features": 10,
+        "stjohnsriver_sha256": "359e1aa54191d2389834fc29ecc9d043865273ec9a87d4e5508519d0f381c700",
+        "jax_river_features": 1,
+        "jax_river_sha256": "03e50421a52f30acf380444c890240cba3971a8d05d87717f2e860d637ca28d1",
+        "nhdLayers": {
+          "NHDFCode": 126,
+          "NHDFeatureToMetadata": 682348,
+          "NHDFlow": 156740,
+          "NHDFlowlineVAA": 120345,
+          "NHDMetadata": 228,
+          "NHDProcessingParameters": 5,
+          "NHDReachCodeMaintenance": 130654,
+          "NHDReachCrossReference": 144441,
+          "NHDSourceCitation": 307,
+          "NHDStatus": 0,
+          "NHDVerticalRelationship": 0,
+          "NHDWaterbody": 88049,
+          "NHDPointEventFC": 2530,
+          "NHDPoint": 105,
+          "NHDLineEventFC": 0,
+          "NHDLine": 235,
+          "NHDFlowline": 121904,
+          "NHDAreaEventFC": 0,
+          "NHDArea": 492
+        },
+        "byLayer": {
+          "coj_jax_river": 1,
+          "coj_stjohnsriver": 10,
+          "nhd_NHDArea": 9,
+          "nhd_NHDFlowline": 514,
+          "nhd_NHDWaterbody": 223
+        },
+        "readMs": 10711,
+        "waterVertices": 55620,
+        "distance": {
+          "parcelsWithin1km": 228369,
+          "waterViewFlag": 89588,
+          "ms": 240398
+        }
+      },
+      "error": null
+    },
+    {
+      "track": "places",
+      "source_system": "overture_places",
+      "target_table": "places",
+      "source_url": "s3://overturemaps-us-west-2/release/2026-08-19.0/theme=places/type=place/*",
+      "artifact_path": null,
+      "artifact_sha256": null,
+      "artifact_etag": null,
+      "artifact_last_modified": null,
+      "artifact_bytes": null,
+      "download_status": null,
+      "rows_staged": 0,
+      "inserted": null,
+      "updated": null,
+      "unchanged": null,
+      "missing_in_source": null,
+      "table_total_after": null,
+      "delta_vs_prev_total": null,
+      "started_at": "2026-11-28T20:11:26.692Z",
+      "finished_at": "2026-11-28T20:11:26.692Z",
+      "status": "failed",
+      "limitations": [
+        "Brand matching by name (Starbucks); confidence varies; CDLA-Permissive 2.0",
+        "Reading the release scans ~2.5 min of remote parquet"
+      ],
+      "notes": {},
+      "error": "IO Error: No files found that match the pattern \"s3://overturemaps-us-west-2/release/2026-08-19.0/theme=places/type=place/*\"\n\nLINE 17:     FROM read_parquet('s3://overturemaps-us-west-2/release/2026-08...\n                  ^"
+    },
+    {
+      "track": "businesses",
+      "source_system": "sunbiz",
+      "target_table": "businesses",
+      "source_url": "sftp://sftp.floridados.gov/doc/cor/",
+      "artifact_path": null,
+      "artifact_sha256": null,
+      "artifact_etag": null,
+      "artifact_last_modified": null,
+      "artifact_bytes": null,
+      "download_status": null,
+      "rows_staged": 0,
+      "inserted": 0,
+      "updated": 0,
+      "unchanged": 0,
+      "missing_in_source": 0,
+      "table_total_after": 444445,
+      "delta_vs_prev_total": 0,
+      "started_at": "2026-11-28T20:11:26.700Z",
+      "finished_at": "2026-11-28T20:11:30.225Z",
+      "status": "completed",
+      "limitations": [
+        "No county filter: rows kept when principal/mailing ZIP starts with 322 or city starts with JACKSONVILLE",
+        "Layout page (dos.sunbiz.org/data-definitions/cor.html) was unreachable (HTTP 522); offsets validated against live records instead",
+        "Officers kept as names only; events file parsed for doc number + raw line"
+      ],
+      "notes": {
+        "baseSnapshot": {
+          "remote": "doc/Quarterly/Cor/cordata.zip",
+          "bytes": 1793034019,
+          "status": "already loaded"
+        },
+        "remoteDailyFiles": 1419,
+        "windowDays": 14,
+        "filesInWindow": 28,
+        "alreadyProcessed": 28,
+        "filesThisRun": [],
+        "filesProcessed": [],
+        "recordsParsed": 0,
+        "baseRecordsParsed": 0,
+        "baseRecordsKept": 0,
+        "eventsStaged": 0,
+        "authoritativeFiles": []
+      },
+      "error": null
+    },
+    {
+      "track": "coj_parcels",
+      "source_system": "coj_parcels",
+      "target_table": "coj_parcels",
+      "source_url": "https://maps.coj.net/coj/rest/services/CityBiz/Parcels/MapServer/0/query",
+      "artifact_path": null,
+      "artifact_sha256": null,
+      "artifact_etag": null,
+      "artifact_last_modified": null,
+      "artifact_bytes": null,
+      "download_status": null,
+      "rows_staged": 409862,
+      "inserted": 0,
+      "updated": 0,
+      "unchanged": 409862,
+      "missing_in_source": 279,
+      "table_total_after": 410141,
+      "delta_vs_prev_total": 0,
+      "started_at": "2026-11-28T20:11:30.454Z",
+      "finished_at": "2026-11-28T20:13:50.429Z",
+      "status": "completed",
+      "limitations": [
+        "US egress only (COJ hosts block non-US and cloud IPs)",
+        "Paged at 2000 rows, concurrency 2, 250 ms delay"
+      ],
+      "notes": {
+        "pages": 205,
+        "total": 409934,
+        "fetchMs": 95856,
+        "featuresFetched": 409934,
+        "matchedToNal": 403465,
+        "withSaleDate": 407062,
+        "floodZones": {
+          "NOT IN FLOOD ZONE": 343906,
+          "0.2 PCT ANNUAL CHANCE FLOOD HAZARD,AE": 20933,
+          "AE": 20051,
+          "0.2 PCT ANNUAL CHANCE FLOOD HAZARD": 17940,
+          "AO": 2692,
+          "A": 1629,
+          "0.2 PCT ANNUAL CHANCE FLOOD HAZARD,AE,VE": 528,
+          "AH": 488
+        }
+      },
+      "error": null
+    },
+    {
+      "track": "coj_addresses",
+      "source_system": "coj_address_points",
+      "target_table": "address_points",
+      "source_url": "https://maps.coj.net/coj/rest/services/ERAT/EratDashboard_3000/MapServer/41/query",
+      "artifact_path": null,
+      "artifact_sha256": null,
+      "artifact_etag": null,
+      "artifact_last_modified": null,
+      "artifact_bytes": null,
+      "download_status": null,
+      "rows_staged": 672408,
+      "inserted": 3,
+      "updated": 106,
+      "unchanged": 672299,
+      "missing_in_source": 1458,
+      "table_total_after": 673866,
+      "delta_vs_prev_total": 3,
+      "started_at": "2026-11-28T20:13:50.696Z",
+      "finished_at": "2026-11-28T20:18:58.492Z",
+      "status": "completed",
+      "limitations": [
+        "US egress only (COJ hosts block non-US and cloud IPs)",
+        "First run is a full paged pull; later runs filter EDIT_DATE",
+        "EDIT_DATE filter rejected (400 Failed to execute query.); full pull instead"
+      ],
+      "notes": {
+        "mode": "full",
+        "where": "1=1",
+        "pages": 337,
+        "total": 672408,
+        "fetchMs": 277659,
+        "rowsFetched": 672408,
+        "matchedToNal": 370539,
+        "authoritativeScope": "whole table (complete snapshot, sole writer)",
+        "lastEditDate": "2026-11-25T10:50:28",
+        "maxEditSeen": "2026-11-25T10:50:28",
+        "watermark": {
+          "advanced": true,
+          "heldRuns": 0,
+          "reason": "complete pull: the whole window was covered"
+        }
+      },
+      "error": null
+    },
+    {
+      "track": "contractors",
+      "source_system": "dbpr_cilb",
+      "target_table": "contractors",
+      "source_url": "https://www2.myfloridalicense.com/sto/file_download/extracts/cilb_certified.csv",
+      "artifact_path": null,
+      "artifact_sha256": null,
+      "artifact_etag": null,
+      "artifact_last_modified": null,
+      "artifact_bytes": null,
+      "download_status": null,
+      "rows_staged": 0,
+      "inserted": null,
+      "updated": null,
+      "unchanged": null,
+      "missing_in_source": null,
+      "table_total_after": null,
+      "delta_vs_prev_total": null,
+      "started_at": "2026-11-28T20:18:58.539Z",
+      "finished_at": "2026-11-28T20:18:58.539Z",
+      "status": "skipped",
+      "limitations": [
+        "HTTP 403 from non-US IPs; from a US runner with a browser UA the files download",
+        "BBB not used: terms forbid aggregation",
+        "skipped: non-US egress (HTTP 403)"
+      ],
+      "notes": {
+        "egress": {
+          "probeUrl": "https://www2.myfloridalicense.com/sto/file_download/extracts/cilb_registered.csv",
+          "egressCountry": "US"
+        }
+      },
+      "error": null
+    },
+    {
+      "track": "permits",
+      "source_system": "coj_jaxepics",
+      "target_table": "permits",
+      "source_url": "https://jaxepics.coj.net/Permit/View/",
+      "artifact_path": null,
+      "artifact_sha256": null,
+      "artifact_etag": null,
+      "artifact_last_modified": null,
+      "artifact_bytes": null,
+      "download_status": null,
+      "rows_staged": 0,
+      "inserted": 0,
+      "updated": 0,
+      "unchanged": 0,
+      "missing_in_source": 0,
+      "table_total_after": 0,
+      "delta_vs_prev_total": 0,
+      "started_at": "2026-11-28T20:18:58.646Z",
+      "finished_at": "2026-11-28T20:19:00.694Z",
+      "status": "completed",
+      "limitations": [
+        "Constrained source: JaxEPICS API behind Akamai WAF (HTTP 403 Access Denied on every /api guess, browser UA included); search/reports require login; no open permit dataset; public-records request is the documented path",
+        "US egress only; one cheap discovery + probe per run is kept as evidence (status codes recorded); enumeration runs only when a probe returns JSON",
+        "Angular shell loads chunks dynamically, so static literal discovery finds no API paths",
+        "endpoint probe with B-25-279425.000: https://jaxepicsapi.coj.net/api/Permit/View/B-25-279425.000 -> 403 (426 B); https://jaxepicsapi.coj.net/api/Permit/B-25-279425.000 -> 403 (417 B); https://jaxepicsapi.coj.net/api/permits/B-25-279425.000 -> 403 (418 B); https://jaxepicsapi.coj.net/api/Permit/GetPermit?permitNumber=B-25-279425.000 -> 403 (404 B); https://jaxepicsapi.coj.net/api/Permit/Details/B-25-279425.000 -> 403 (429 B)",
+        "constrained: JaxEPICS API behind Akamai WAF (403 Access Denied on every /api guess); search/reports require login; no open dataset; public-records request (PRR) is the documented path; enumeration skipped, no permit numbers claimed"
+      ],
+      "notes": {
+        "apiPathsDiscovered": [],
+        "bundles": [
+          {
+            "url": "https://js.arcgis.com/calcite-components/3.0.3/calcite.esm.js",
+            "status": 200,
+            "bytes": 53909,
+            "literals": 0
+          },
+          {
+            "url": "https://jaxepics.coj.net/polyfills-5FDKUQTZ.js",
+            "status": 200,
+            "bytes": 34609,
+            "literals": 0
+          },
+          {
+            "url": "https://jaxepics.coj.net/main-ASNNLHHI.js",
+            "status": 200,
+            "bytes": 616,
+            "literals": 0
+          }
+        ],
+        "candidateEndpoints": [
+          "/api/Permit/View/{permitNumber}",
+          "/api/Permit/{permitNumber}",
+          "/api/permits/{permitNumber}",
+          "/api/Permit/GetPermit?permitNumber={permitNumber}",
+          "/api/Permit/Details/{permitNumber}"
+        ],
+        "probeAttempts": [
+          {
+            "endpoint": "/api/Permit/View/{permitNumber}",
+            "url": "https://jaxepicsapi.coj.net/api/Permit/View/B-25-279425.000",
+            "status": 403,
+            "bytes": 426,
+            "json": false
+          },
+          {
+            "endpoint": "/api/Permit/{permitNumber}",
+            "url": "https://jaxepicsapi.coj.net/api/Permit/B-25-279425.000",
+            "status": 403,
+            "bytes": 417,
+            "json": false
+          },
+          {
+            "endpoint": "/api/permits/{permitNumber}",
+            "url": "https://jaxepicsapi.coj.net/api/permits/B-25-279425.000",
+            "status": 403,
+            "bytes": 418,
+            "json": false
+          },
+          {
+            "endpoint": "/api/Permit/GetPermit?permitNumber={permitNumber}",
+            "url": "https://jaxepicsapi.coj.net/api/Permit/GetPermit?permitNumber=B-25-279425.000",
+            "status": 403,
+            "bytes": 404,
+            "json": false
+          },
+          {
+            "endpoint": "/api/Permit/Details/{permitNumber}",
+            "url": "https://jaxepicsapi.coj.net/api/Permit/Details/B-25-279425.000",
+            "status": 403,
+            "bytes": 429,
+            "json": false
+          }
+        ],
+        "constrained": true,
+        "throughput": {
+          "hits": 0,
+          "misses": 0,
+          "errors": 0,
+          "minutes": 0,
+          "permitsPerMin": 0
+        }
+      },
+      "error": null
+    },
+    {
+      "track": "pa_detail",
+      "source_system": "duval_pa_detail",
+      "target_table": "pa_detail_buildings",
+      "source_url": "https://paopropertysearch.coj.net/Basic/Detail.aspx?RE=",
+      "artifact_path": null,
+      "artifact_sha256": null,
+      "artifact_etag": null,
+      "artifact_last_modified": null,
+      "artifact_bytes": null,
+      "download_status": null,
+      "rows_staged": 0,
+      "inserted": null,
+      "updated": null,
+      "unchanged": null,
+      "missing_in_source": null,
+      "table_total_after": null,
+      "delta_vs_prev_total": null,
+      "started_at": "2026-11-28T20:24:52.288Z",
+      "finished_at": "2026-11-28T20:24:52.288Z",
+      "status": "failed",
+      "limitations": [
+        "US egress only (paopropertysearch.coj.net blocks non-US and cloud IPs); concurrency 2, 400 ms delay",
+        "Slow source by design: ~300 pages per run; full seed (398,324 parcels) needs many runs; throughput recorded per run",
+        "Lexicon transform runs the vendored Elephant scripts per page; owners/*.json prerequisites come from the mapping scripts on the same page"
+      ],
+      "notes": {},
+      "error": "Staging staging.sales_history_pa__h has 1 duplicate natural keys (sale_key); refusing to merge"
+    },
+    {
+      "track": "links",
+      "source_system": "duval_reconciliation",
+      "target_table": "entity_links",
+      "source_url": "derived",
+      "artifact_path": null,
+      "artifact_sha256": null,
+      "artifact_etag": null,
+      "artifact_last_modified": null,
+      "artifact_bytes": null,
+      "download_status": null,
+      "rows_staged": 323925,
+      "inserted": 0,
+      "updated": 0,
+      "unchanged": 323925,
+      "missing_in_source": 0,
+      "table_total_after": 323925,
+      "delta_vs_prev_total": 0,
+      "started_at": "2026-11-28T20:24:52.291Z",
+      "finished_at": "2026-11-28T20:25:04.802Z",
+      "status": "completed",
+      "limitations": [
+        "Address matching is exact on the normalized line 1 + ZIP5; unit-level mismatches are not linked"
+      ],
+      "notes": {
+        "links": [
+          {
+            "link_type": "address_parcel",
+            "match_method": "parcel_id_norm",
+            "n": 371241
+          },
+          {
+            "link_type": "business_parcel",
+            "match_method": "owner_name_match",
+            "n": 27901
+          },
+          {
+            "link_type": "business_parcel",
+            "match_method": "situs_address_match",
+            "n": 244443
+          },
+          {
+            "link_type": "coj_parcel_parcel",
+            "match_method": "parcel_id_norm",
+            "n": 403726
+          },
+          {
+            "link_type": "parcel_owner",
+            "match_method": "owner_name_mailing_hash",
+            "n": 404023
+          }
+        ],
+        "parcelsLinkedToBusiness": 117645,
+        "businessesLinkedToParcel": 229843,
+        "owners": 323925
+      },
+      "error": null
+    }
+  ],
+  "limitations": [
+    "appraisal: FDOR posts only the current roll type; prior years by email request",
+    "appraisal: No roof attributes in the bulk roll (ACT_YR_BLT/EFF_YR_BLT used as roof-age proxy)",
+    "appraisal: Sale fields cover only the roll's current and prior year (2025-2026)",
+    "sales: Sale dates carry year+month only (day unknown; stored as first of month)",
+    "sales: Only 2025-2026 transfers; older tenure comes from the COJ parcels layer (SALESL*)",
+    "geometry: 192 MB archive; centroids computed from polygons (not rooftop points)",
+    "geometry: Parcels present in NAL but missing from the shapefile get no coordinates",
+    "transit: No GTFS-RT; no licence text published",
+    "transit: Walking distance is straight-line (haversine), not network distance",
+    "water: Water view is a proximity proxy (centroid within 150 m of a mapped shoreline vertex, or parcel bbox within 30 m), not a sightline analysis; distances beyond ~1 km are not computed",
+    "water: NHD lake/pond polygons below 1 ha and unnamed flowlines are excluded",
+    "water: Parcel polygons are not stored; the parcel bounding box stands in for the polygon",
+    "places: Brand matching by name (Starbucks); confidence varies; CDLA-Permissive 2.0",
+    "places: Reading the release scans ~2.5 min of remote parquet",
+    "businesses: No county filter: rows kept when principal/mailing ZIP starts with 322 or city starts with JACKSONVILLE",
+    "businesses: Layout page (dos.sunbiz.org/data-definitions/cor.html) was unreachable (HTTP 522); offsets validated against live records instead",
+    "businesses: Officers kept as names only; events file parsed for doc number + raw line",
+    "coj_parcels: US egress only (COJ hosts block non-US and cloud IPs)",
+    "coj_parcels: Paged at 2000 rows, concurrency 2, 250 ms delay",
+    "coj_addresses: US egress only (COJ hosts block non-US and cloud IPs)",
+    "coj_addresses: First run is a full paged pull; later runs filter EDIT_DATE",
+    "coj_addresses: EDIT_DATE filter rejected (400 Failed to execute query.); full pull instead",
+    "contractors: HTTP 403 from non-US IPs; from a US runner with a browser UA the files download",
+    "contractors: BBB not used: terms forbid aggregation",
+    "contractors: skipped: non-US egress (HTTP 403)",
+    "permits: Constrained source: JaxEPICS API behind Akamai WAF (HTTP 403 Access Denied on every /api guess, browser UA included); search/reports require login; no open permit dataset; public-records request is the documented path",
+    "permits: US egress only; one cheap discovery + probe per run is kept as evidence (status codes recorded); enumeration runs only when a probe returns JSON",
+    "permits: Angular shell loads chunks dynamically, so static literal discovery finds no API paths",
+    "permits: endpoint probe with B-25-279425.000: https://jaxepicsapi.coj.net/api/Permit/View/B-25-279425.000 -> 403 (426 B); https://jaxepicsapi.coj.net/api/Permit/B-25-279425.000 -> 403 (417 B); https://jaxepicsapi.coj.net/api/permits/B-25-279425.000 -> 403 (418 B); https://jaxepicsapi.coj.net/api/Permit/GetPermit?permitNumber=B-25-279425.000 -> 403 (404 B); https://jaxepicsapi.coj.net/api/Permit/Details/B-25-279425.000 -> 403 (429 B)",
+    "permits: constrained: JaxEPICS API behind Akamai WAF (403 Access Denied on every /api guess); search/reports require login; no open dataset; public-records request (PRR) is the documented path; enumeration skipped, no permit numbers claimed",
+    "pa_detail: US egress only (paopropertysearch.coj.net blocks non-US and cloud IPs); concurrency 2, 400 ms delay",
+    "pa_detail: Slow source by design: ~300 pages per run; full seed (398,324 parcels) needs many runs; throughput recorded per run",
+    "pa_detail: Lexicon transform runs the vendored Elephant scripts per page; owners/*.json prerequisites come from the mapping scripts on the same page",
+    "links: Address matching is exact on the normalized line 1 + ZIP5; unit-level mismatches are not linked"
+  ],
+  "totals": {
+    "parcels": 404023,
+    "parcel_geometry": 405716,
+    "sales_history": 551666,
+    "permits": 0,
+    "contractors": 4142,
+    "businesses": 444445,
+    "business_events": 121804,
+    "places": 3084,
+    "transit_stops": 2528,
+    "transit_routes": 46,
+    "water_bodies": 757,
+    "address_points": 673866,
+    "coj_parcels": 410141,
+    "owners": 323925,
+    "entity_links": 1451334,
+    "derived.properties_features": 404023
+  },
+  "artifacts": {
+    "queryTable": {
+      "path": "query-table.parquet",
+      "rows": 404023,
+      "bytes": 51270284,
+      "sha256": "b980667484deeef6be18f85b16c20f242fa22f726351c509cbb23680aa214125",
+      "cid": "Qmc9f7xbdEyKR7vrqYtqUTVTJxeGmofbmhCgfqY6eCbPkb",
+      "cidV1": "bafybeigngkyw22kt3vjwwirqjpwuhs7ojtt4suvqbmuxrx5xq3adtqdy3a",
+      "validationOk": true,
+      "problems": []
+    },
+    "tables": {
+      "parcels": {
+        "path": "tables/parcels.parquet",
+        "rows": 404023,
+        "bytes": 38911589,
+        "sha256": "8e2a7156c31167e9af01a40dc405aba2fc0d246441f7ffba89696b6e7ae8a943",
+        "cid": "QmVjVDJBssTQu7HCJJA2HW17XN5v1yzdRV2LjFbJni93fi",
+        "cidV1": "bafybeidn3nw5wag3jlspvw4plvhyaclskepvlsed3h63l54uicqwkifohu"
+      },
+      "parcel_geometry": {
+        "path": "tables/parcel_geometry.parquet",
+        "rows": 405716,
+        "bytes": 25307296,
+        "sha256": "66b7a056cc8b0a6da952f49b672a072d2e59e86e7e574a758f284996e7b64adb",
+        "cid": "QmNZLbUGJQF2ZQEmGjMkMXuzpZLQhmPuZM5QFh34yE3g8W",
+        "cidV1": "bafybeiadiaiyrcviba6kdqf433hymsmorirwmfk5pqjzgrgk4rt3fjntb4"
+      },
+      "sales_history": {
+        "path": "tables/sales_history.parquet",
+        "rows": 551666,
+        "bytes": 34558772,
+        "sha256": "145cb2b5b53ee2c803fd79418fe4202dbc64b5a4150208a244ea5f4b28ca6f27",
+        "cid": "QmVC5W7zuQDFvLnMeCPRueeVaKifWqbYk2mqUV3CdP6iDq",
+        "cidV1": "bafybeidfz6oxucyhpjao5syqcfcspxdzamch66ouleq3ryakgyurxyrocq"
+      },
+      "contractors": {
+        "path": "tables/contractors.parquet",
+        "rows": 4142,
+        "bytes": 216156,
+        "sha256": "5341aca413444b4319cec3d758fde7129b5faa4546136042617957019e506594",
+        "cid": "Qma5E4LrrmWDUs2CqXpXojKKDsGH9zKH9bLh4DWZC3vnsz",
+        "cidV1": "bafybeifolcugyil67w2pzxdhpxreuvpdsbzmy6bpb35kanagfm2mhauxve"
+      },
+      "businesses": {
+        "path": "tables/businesses.parquet",
+        "rows": 444445,
+        "bytes": 43143572,
+        "sha256": "95abffaaacc8be9c34a2395a6153d03d77d1904027ee871d1a8930be7c6d2666",
+        "cid": "QmPuAuER1jrE2tg6NU2uieXMsnUHhEDRdgUfExMcBmgYBs",
+        "cidV1": "bafybeiaxgbuswij6qkmiacv2crw2t55tdqlvpaxvep2r7g5m6t46vzlcvi"
+      },
+      "places": {
+        "path": "tables/places.parquet",
+        "rows": 3084,
+        "bytes": 382955,
+        "sha256": "75d406d73946641d17aed697a5b5e785f7437074d23abccecf621408602ad276",
+        "cid": "QmP1Qhhp3EhDUMCAbjPeyJdGzjWi8gQRuhLNvQekK6qvQT",
+        "cidV1": "bafybeiaj5xifsumjswaevdd6n2rqpq7chtxampmezhe5h2pvsyyi2tmccq"
+      },
+      "transit_stops": {
+        "path": "tables/transit_stops.parquet",
+        "rows": 2528,
+        "bytes": 112326,
+        "sha256": "06834848894165352408dfbae79a1091d59c73f3a18ea3eb48c80a11a56d2b86",
+        "cid": "QmaqPboYR9yiZoA8RvcMdwvMX9v2qFrWPEHkj4ivGjd5wo",
+        "cidV1": "bafybeifzveam3y3nruht7nkk3kumlem7ramuduhhexhswy5edlxpy7luli"
+      },
+      "water_bodies": {
+        "path": "tables/water_bodies.parquet",
+        "rows": 757,
+        "bytes": 3161848,
+        "sha256": "73f8f595ca545393e835f1f1b229f312ed5bb782f24a11982d5a2c10d1c119d5",
+        "cid": "QmbsB5t72MmKa7uRCVfAwFek5TnTgum1jYMTtu6ANKo7vt",
+        "cidV1": "bafybeigi7gzs5fqomvi6phscks7wsj6sdqkelfguubzvtckwlpfrbzmghu"
+      },
+      "address_points": {
+        "path": "tables/address_points.parquet",
+        "rows": 673866,
+        "bytes": 28278818,
+        "sha256": "de5ebb1d569bcbd4b9ceac479d30a6071c0557587b67a524493ebcb553106644",
+        "cid": "QmZtFNDVN1ugHVUNYtCic3tNZVExaCtQDS9J8RMimpAR8a",
+        "cidV1": "bafybeiflrc7ylo3caflth3scv5z7knsnixvoe57tef6ayoldfm4obyc2f4"
+      },
+      "entity_links": {
+        "path": "tables/entity_links.parquet",
+        "rows": 1451334,
+        "bytes": 46763592,
+        "sha256": "3278230f5abb64c239212b12b3ee4e547add5ae9272fb55b397719c3846d3da6",
+        "cid": "QmVotzUgG3Cw8b5iC3WQqDkkUexAn1NkiTovxXhEcuc6FN",
+        "cidV1": "bafybeido7sr2xjpcdwv3cx32cok2dt32wlgp73hlc3zpsgjmskeleu2bzu"
+      }
+    },
+    "egressCountry": "US",
+    "coverage": {
+      "path": "dataset-coverage.json",
+      "bytes": 14453,
+      "sha256": "97d045ebe882c92171126c3852231552b99fa143aa9038f29c90fd4f48269012",
+      "cid": "QmYeuJghchESdB74XUsDKv7VfaZBtmFzi1W21XoqmKn4YB",
+      "cidV1": "bafybeiezihj6tmeqcw7gyfiebcmxa2kyodwb7np6pjyjzcul7navxd2deq"
+    }
+  },
+  "error": null
+}
