@@ -1,134 +1,134 @@
 {
   "county": "duval",
-  "updated_at": "2026-11-29T07:55:43.277Z",
+  "updated_at": "2026-11-29T20:58:56.542Z",
   "tables": {
     "parcels": {
       "max": 404023,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 404023,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "parcel_geometry": {
       "max": 405716,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 405716,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "sales_history": {
-      "max": 553084,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
-      "current": 553084,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "max": 554829,
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
+      "current": 554829,
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "permits": {
       "max": 0,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 0,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "contractors": {
       "max": 4142,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 4142,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "businesses": {
       "max": 444445,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 444445,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "business_events": {
       "max": 121804,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 121804,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "places": {
       "max": 3084,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 3084,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "transit_stops": {
       "max": 2528,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 2528,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "transit_routes": {
       "max": 46,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 46,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "water_bodies": {
       "max": 757,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 757,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "address_points": {
       "max": 673866,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 673866,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "coj_parcels": {
       "max": 410141,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 410141,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "owners": {
       "max": 323925,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 323925,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "entity_links": {
       "max": 1451334,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 1451334,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     },
     "derived.properties_features": {
       "max": 404023,
-      "max_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "max_at": "2026-11-29T07:55:43.277Z",
+      "max_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "max_at": "2026-11-29T20:58:56.542Z",
       "current": 404023,
-      "current_run_id": "01M8K3KTQB2TPFQG2ZCY9JN67G",
-      "current_at": "2026-11-29T07:55:43.277Z"
+      "current_run_id": "01M8MGDPP4PAG55HZ38WARNBBB",
+      "current_at": "2026-11-29T20:58:56.542Z"
     }
   },
   "events": [
