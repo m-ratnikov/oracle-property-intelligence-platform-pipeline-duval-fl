@@ -1,14 +1,14 @@
 {
   "county": "duval",
-  "updated_at": "2026-12-11T15:37:47.000Z",
+  "updated_at": "2026-12-12T10:01:22.565Z",
   "by_event": {
-    "schedule": 361,
+    "schedule": 362,
     "workflow_dispatch": 19
   },
   "by_event_conclusion": {
     "schedule": {
       "in_progress": 1,
-      "failure": 259,
+      "failure": 260,
       "success": 100,
       "cancelled": 1
     },
@@ -24,17 +24,28 @@
     "endpoint": "https://api.github.com/repos/m-ratnikov/oracle-property-intelligence-platform-pipeline-duval-fl/actions/workflows/pipeline.yml/runs?per_page=100",
     "repository": "m-ratnikov/oracle-property-intelligence-platform-pipeline-duval-fl",
     "workflow": "pipeline.yml",
-    "fetched_at": "2026-12-11T15:37:46.997Z",
-    "api_total": 380,
+    "fetched_at": "2026-12-12T10:01:22.563Z",
+    "api_total": 381,
     "pages": 4,
     "detail": null
   },
   "workflow_runs": [
     {
-      "ci_run_id": "48809283051",
+      "ci_run_id": "48958274125",
       "event": "schedule",
       "status": "in_progress",
       "conclusion": null,
+      "head_branch": "main",
+      "head_sha": "f78d7e89b9f65be8d451d621db9a7995055eba91",
+      "run_attempt": 1,
+      "run_started_at": "2026-12-12T09:32:57Z",
+      "html_url": "https://github.com/m-ratnikov/oracle-property-intelligence-platform-pipeline-duval-fl/actions/runs/48958274125"
+    },
+    {
+      "ci_run_id": "48809283051",
+      "event": "schedule",
+      "status": "completed",
+      "conclusion": "failure",
       "head_branch": "main",
       "head_sha": "a99046a8b6fdedbd4e29bc2906c75c9c434b35c0",
       "run_attempt": 1,
@@ -4212,6 +4223,34 @@
     }
   ],
   "runs": [
+    {
+      "run_id": "01M9MV3YTHEH637CN8T1P4T2H2",
+      "kind": "consolidation",
+      "trigger": "consolidation",
+      "ci_event": "schedule",
+      "ci_workflow": "pipeline",
+      "ci_run_id": "48958274125",
+      "ci_run_attempt": "1",
+      "ci_run_url": "https://github.com/m-ratnikov/oracle-property-intelligence-platform-pipeline-duval-fl/actions/runs/48958274125",
+      "ci_ref": "main",
+      "started_at": "2026-12-12T10:00:01.618Z",
+      "finished_at": "2026-12-12T10:00:44.084Z",
+      "status": "completed"
+    },
+    {
+      "run_id": "01M9MSYFD7HK9FP85QSQWRSDCJ",
+      "kind": "ingestion",
+      "trigger": "schedule",
+      "ci_event": "schedule",
+      "ci_workflow": "pipeline",
+      "ci_run_id": "48958274125",
+      "ci_run_attempt": "1",
+      "ci_run_url": "https://github.com/m-ratnikov/oracle-property-intelligence-platform-pipeline-duval-fl/actions/runs/48958274125",
+      "ci_ref": "main",
+      "started_at": "2026-12-12T09:39:33.417Z",
+      "finished_at": "2026-12-12T09:59:57.062Z",
+      "status": "completed_with_errors"
+    },
     {
       "run_id": "01M9JVZ74WMY0JH4E3NXH75TD5",
       "kind": "consolidation",
