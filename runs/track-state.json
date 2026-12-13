@@ -1,35 +1,35 @@
 {
   "county": "duval",
-  "run_id": "01M9PTNQ8WJDPS3Y20CRJKT7GS",
-  "updated_at": "2026-12-13T04:48:16.851Z",
+  "run_id": "01M9RNJ2NS958WSGR20N3RSRAB",
+  "updated_at": "2026-12-13T21:57:43.006Z",
   "state": [
     {
       "track": "coj_addresses",
       "key": "last_edit_date_iso",
       "value": "2026-12-08T14:14:26",
-      "updated_at": "2026-12-13T04:41:19Z",
-      "run_id": "01M9PTNQ8WJDPS3Y20CRJKT7GS"
+      "updated_at": "2026-12-13T21:50:37Z",
+      "run_id": "01M9RNJ2NS958WSGR20N3RSRAB"
     },
     {
       "track": "coj_addresses",
       "key": "watermark_held_runs",
       "value": "0",
-      "updated_at": "2026-12-13T04:41:19Z",
-      "run_id": "01M9PTNQ8WJDPS3Y20CRJKT7GS"
+      "updated_at": "2026-12-13T21:50:37Z",
+      "run_id": "01M9RNJ2NS958WSGR20N3RSRAB"
     },
     {
       "track": "pa_detail",
       "key": "seed_cursor",
-      "value": "106105",
-      "updated_at": "2026-12-13T04:47:48Z",
-      "run_id": "01M9PTNQ8WJDPS3Y20CRJKT7GS"
+      "value": "106405",
+      "updated_at": "2026-12-13T21:57:14Z",
+      "run_id": "01M9RNJ2NS958WSGR20N3RSRAB"
     },
     {
       "track": "permits",
       "key": "discovered_api",
       "value": "[]",
-      "updated_at": "2026-12-13T04:41:41Z",
-      "run_id": "01M9PTNQ8WJDPS3Y20CRJKT7GS"
+      "updated_at": "2026-12-13T21:50:59Z",
+      "run_id": "01M9RNJ2NS958WSGR20N3RSRAB"
     }
   ]
 }
