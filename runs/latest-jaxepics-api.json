@@ -1,10 +1,10 @@
 {
-  "discoveredAt": "2026-12-13T21:50:59.108Z",
+  "discoveredAt": "2026-12-15T14:13:35.107Z",
   "shellUrl": "https://jaxepics.coj.net/Permit/View/B-25-279425.000",
   "scripts": [
     "https://js.arcgis.com/calcite-components/3.0.3/calcite.esm.js",
     "polyfills-5FDKUQTZ.js",
-    "main-EPJLMIKH.js"
+    "main-UJ2QBQRF.js"
   ],
   "bundles": [
     {
@@ -20,9 +20,9 @@
       "literals": 0
     },
     {
-      "url": "https://jaxepics.coj.net/main-EPJLMIKH.js",
+      "url": "https://jaxepics.coj.net/main-UJ2QBQRF.js",
       "status": 200,
-      "bytes": 616,
+      "bytes": 588,
       "literals": 0
     }
   ],
