@@ -1,6 +1,6 @@
 {
   "county": "duval",
-  "exportedAt": "2026-12-17T22:34:07.222Z",
+  "exportedAt": "2026-12-18T05:51:07.736Z",
   "datasets": [
     {
       "county": "duval",
@@ -34,7 +34,7 @@
       "expected_count": 64532,
       "first_loaded_at": "2026-08-21T13:59:15Z",
       "last_loaded_at": "2026-08-21T13:59:15Z",
-      "cid": "QmQ31ZcUoZwYhzPQWSdHgTkTTbFoytWRRLw982M4JJsvMv",
+      "cid": "QmYjYuS8nebdgDz8BAG2YVKVZzqu4C4DCGitdm2bzLKT3x",
       "ipns_label": "duval-oracle-artifacts",
       "track": "sales",
       "source_system": "fdor_sdf",
@@ -50,10 +50,10 @@
       "last_run_status": "completed",
       "requires_us_egress": false,
       "last_skip_reason": null,
-      "table_rows_total": 598820,
-      "rows_from_other_tracks": 534288,
+      "table_rows_total": 600569,
+      "rows_from_other_tracks": 536037,
       "additional_rows_by_source": {
-        "PA_DETAIL": 534288
+        "PA_DETAIL": 536037
       }
     },
     {
@@ -75,7 +75,7 @@
         "192 MB archive; centroids computed from polygons (not rooftop points)",
         "Parcels present in NAL but missing from the shapefile get no coordinates"
       ],
-      "last_run_id": "01MA30Z2W8WDZAC47Y7D51EGJ5",
+      "last_run_id": "01MA3T005M782E150QB3WNF71H",
       "last_run_status": "completed",
       "requires_us_egress": false,
       "last_skip_reason": null,
@@ -101,7 +101,7 @@
         "No GTFS-RT; no licence text published",
         "Walking distance is straight-line (haversine), not network distance"
       ],
-      "last_run_id": "01MA30Z2W8WDZAC47Y7D51EGJ5",
+      "last_run_id": "01MA3T005M782E150QB3WNF71H",
       "last_run_status": "completed",
       "requires_us_egress": false,
       "last_skip_reason": null,
@@ -128,7 +128,7 @@
         "NHD lake/pond polygons below 1 ha and unnamed flowlines are excluded",
         "Parcel polygons are not stored; the parcel bounding box stands in for the polygon"
       ],
-      "last_run_id": "01MA30Z2W8WDZAC47Y7D51EGJ5",
+      "last_run_id": "01MA3T005M782E150QB3WNF71H",
       "last_run_status": "completed",
       "requires_us_egress": false,
       "last_skip_reason": null,
@@ -163,11 +163,11 @@
     {
       "county": "duval",
       "source": "sunbiz",
-      "ingested_count": 445663,
-      "expected_count": 445663,
+      "ingested_count": 445741,
+      "expected_count": 445741,
       "first_loaded_at": "2026-08-21T18:36:07Z",
-      "last_loaded_at": "2026-12-17T06:05:55Z",
-      "cid": "QmNrwZuytpmfDFwCFg9z5DoEdPFvfy4seWKYRjhijzQN6S",
+      "last_loaded_at": "2026-12-18T05:35:35Z",
+      "cid": "QmNwActoB8m76H1ptPv2rZEUPeTH4XYUayVqHFu5P71gsR",
       "ipns_label": "duval-oracle-artifacts",
       "track": "businesses",
       "source_system": "sunbiz",
@@ -180,22 +180,22 @@
         "Layout page (dos.sunbiz.org/data-definitions/cor.html) was unreachable (HTTP 522); offsets validated against live records instead",
         "Officers kept as names only; events file parsed for doc number + raw line"
       ],
-      "last_run_id": "01MA30Z2W8WDZAC47Y7D51EGJ5",
+      "last_run_id": "01MA3T005M782E150QB3WNF71H",
       "last_run_status": "completed",
       "requires_us_egress": false,
       "last_skip_reason": null,
-      "events": 140093,
-      "files_processed": 221,
-      "parcels_linked_to_business": 117858
+      "events": 141677,
+      "files_processed": 223,
+      "parcels_linked_to_business": 117879
     },
     {
       "county": "duval",
       "source": "entity_links",
-      "ingested_count": 1452809,
-      "expected_count": 1452809,
-      "first_loaded_at": "2026-12-17T22:33:28Z",
-      "last_loaded_at": "2026-12-17T22:33:28Z",
-      "cid": "QmbmrDRVWqXZZH73pPko1r7VSYiRJhBPQzWrMaYE88bRqV",
+      "ingested_count": 1452861,
+      "expected_count": 1452861,
+      "first_loaded_at": "2026-12-18T05:50:24Z",
+      "last_loaded_at": "2026-12-18T05:50:24Z",
+      "cid": "Qmbyj7cVaWySNgLAqoLsptRYDPHvUFdDWH4Mn9aXC787K1",
       "ipns_label": "duval-oracle-artifacts",
       "track": "links",
       "source_system": "duval_reconciliation",
@@ -206,7 +206,7 @@
       "limitations": [
         "Address matching is exact on the normalized line 1 + ZIP5; unit-level mismatches are not linked"
       ],
-      "last_run_id": "01MA30Z2W8WDZAC47Y7D51EGJ5",
+      "last_run_id": "01MA3T005M782E150QB3WNF71H",
       "last_run_status": "completed",
       "requires_us_egress": false,
       "last_skip_reason": null,
@@ -231,7 +231,7 @@
         "US egress only (COJ hosts block non-US and cloud IPs)",
         "Paged at 2000 rows, concurrency 2, 250 ms delay"
       ],
-      "last_run_id": "01MA30Z2W8WDZAC47Y7D51EGJ5",
+      "last_run_id": "01MA3T005M782E150QB3WNF71H",
       "last_run_status": "completed",
       "requires_us_egress": true,
       "last_skip_reason": "skipped: non-US egress (HTTP 0, fetch failed)",
@@ -256,7 +256,7 @@
         "US egress only (COJ hosts block non-US and cloud IPs)",
         "First run is a full paged pull; later runs filter EDIT_DATE"
       ],
-      "last_run_id": "01MA30Z2W8WDZAC47Y7D51EGJ5",
+      "last_run_id": "01MA3T005M782E150QB3WNF71H",
       "last_run_status": "completed",
       "requires_us_egress": true,
       "last_skip_reason": "skipped: non-US egress (HTTP 0, fetch failed)"
@@ -280,7 +280,7 @@
         "HTTP 403 from non-US IPs; from a US runner with a browser UA the files download",
         "BBB not used: terms forbid aggregation"
       ],
-      "last_run_id": "01MA30Z2W8WDZAC47Y7D51EGJ5",
+      "last_run_id": "01MA3T005M782E150QB3WNF71H",
       "last_run_status": "completed",
       "requires_us_egress": true,
       "last_skip_reason": "skipped: non-US egress (HTTP 403)",
@@ -306,7 +306,7 @@
         "US egress only; one cheap discovery + probe per run is kept as evidence (status codes recorded); enumeration runs only when a probe returns JSON",
         "Angular shell loads chunks dynamically, so static literal discovery finds no API paths"
       ],
-      "last_run_id": "01MA30Z2W8WDZAC47Y7D51EGJ5",
+      "last_run_id": "01MA3T005M782E150QB3WNF71H",
       "last_run_status": "completed",
       "requires_us_egress": true,
       "last_skip_reason": "skipped: non-US egress (HTTP 0, fetch failed)",
@@ -316,10 +316,10 @@
     {
       "county": "duval",
       "source": "pa_detail",
-      "ingested_count": 102078,
+      "ingested_count": 102369,
       "expected_count": 398324,
       "first_loaded_at": "2026-08-21T18:51:08Z",
-      "last_loaded_at": "2026-12-17T22:33:27Z",
+      "last_loaded_at": "2026-12-18T05:50:22Z",
       "cid": null,
       "ipns_label": null,
       "track": "pa_detail",
@@ -333,11 +333,11 @@
         "Slow source by design: ~300 pages per run; full seed (398,324 parcels) needs many runs; throughput recorded per run",
         "Lexicon transform runs the vendored Elephant scripts per page; owners/*.json prerequisites come from the mapping scripts on the same page"
       ],
-      "last_run_id": "01MA30Z2W8WDZAC47Y7D51EGJ5",
+      "last_run_id": "01MA3T005M782E150QB3WNF71H",
       "last_run_status": "completed",
       "requires_us_egress": true,
       "last_skip_reason": "skipped: non-US egress (HTTP 0, fetch failed)",
-      "sales_history_rows_contributed": 534288
+      "sales_history_rows_contributed": 536037
     }
   ]
 }
