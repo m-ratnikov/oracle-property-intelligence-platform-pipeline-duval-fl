@@ -1,6 +1,6 @@
 {
   "county": "duval",
-  "exportedAt": "2026-12-19T21:48:24.077Z",
+  "exportedAt": "2026-12-20T05:12:13.805Z",
   "datasets": [
     {
       "county": "duval",
@@ -75,7 +75,7 @@
         "192 MB archive; centroids computed from polygons (not rooftop points)",
         "Parcels present in NAL but missing from the shapefile get no coordinates"
       ],
-      "last_run_id": "01MA831RK3356DM22RXTSFF668",
+      "last_run_id": "01MA8XDRMVDB7K8XNY17T6P6QW",
       "last_run_status": "completed",
       "requires_us_egress": false,
       "last_skip_reason": null,
@@ -101,7 +101,7 @@
         "No GTFS-RT; no licence text published",
         "Walking distance is straight-line (haversine), not network distance"
       ],
-      "last_run_id": "01MA831RK3356DM22RXTSFF668",
+      "last_run_id": "01MA8XDRMVDB7K8XNY17T6P6QW",
       "last_run_status": "completed",
       "requires_us_egress": false,
       "last_skip_reason": null,
@@ -128,7 +128,7 @@
         "NHD lake/pond polygons below 1 ha and unnamed flowlines are excluded",
         "Parcel polygons are not stored; the parcel bounding box stands in for the polygon"
       ],
-      "last_run_id": "01MA831RK3356DM22RXTSFF668",
+      "last_run_id": "01MA8XDRMVDB7K8XNY17T6P6QW",
       "last_run_status": "completed",
       "requires_us_egress": false,
       "last_skip_reason": null,
@@ -180,7 +180,7 @@
         "Layout page (dos.sunbiz.org/data-definitions/cor.html) was unreachable (HTTP 522); offsets validated against live records instead",
         "Officers kept as names only; events file parsed for doc number + raw line"
       ],
-      "last_run_id": "01MA831RK3356DM22RXTSFF668",
+      "last_run_id": "01MA8XDRMVDB7K8XNY17T6P6QW",
       "last_run_status": "completed",
       "requires_us_egress": false,
       "last_skip_reason": null,
@@ -193,9 +193,9 @@
       "source": "entity_links",
       "ingested_count": 1452938,
       "expected_count": 1452938,
-      "first_loaded_at": "2026-12-19T21:47:45Z",
-      "last_loaded_at": "2026-12-19T21:47:45Z",
-      "cid": "QmQkgjkWrtyBZ8JUBAMDkCcCXquAmcEJSx5NQQeUyVe8LX",
+      "first_loaded_at": "2026-12-20T05:11:47Z",
+      "last_loaded_at": "2026-12-20T05:11:47Z",
+      "cid": "QmcPHBHkRDv7aW3uHgT1gqGhqKSb8yEPp3eC4qzeqG4uiB",
       "ipns_label": "duval-oracle-artifacts",
       "track": "links",
       "source_system": "duval_reconciliation",
@@ -206,7 +206,7 @@
       "limitations": [
         "Address matching is exact on the normalized line 1 + ZIP5; unit-level mismatches are not linked"
       ],
-      "last_run_id": "01MA831RK3356DM22RXTSFF668",
+      "last_run_id": "01MA8XDRMVDB7K8XNY17T6P6QW",
       "last_run_status": "completed",
       "requires_us_egress": false,
       "last_skip_reason": null,
@@ -280,7 +280,7 @@
         "HTTP 403 from non-US IPs; from a US runner with a browser UA the files download",
         "BBB not used: terms forbid aggregation"
       ],
-      "last_run_id": "01MA831RK3356DM22RXTSFF668",
+      "last_run_id": "01MA8XDRMVDB7K8XNY17T6P6QW",
       "last_run_status": "completed",
       "requires_us_egress": true,
       "last_skip_reason": "skipped: non-US egress (HTTP 403)",
