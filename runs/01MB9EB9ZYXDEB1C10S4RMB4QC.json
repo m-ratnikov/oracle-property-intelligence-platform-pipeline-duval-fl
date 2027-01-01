@@ -1,0 +1,76 @@
+{
+  "run_id": "01MB9EB9ZYXDEB1C10S4RMB4QC",
+  "county": "duval",
+  "started_at": "2027-01-01T20:16:35.839Z",
+  "finished_at": "2027-01-01T20:17:11.411Z",
+  "status": "completed",
+  "trigger": "consolidation",
+  "git_sha": null,
+  "tracks": [
+    "consolidation"
+  ],
+  "window": "changed",
+  "sources": [
+    {
+      "track": "consolidation",
+      "source_system": "duval_consolidation",
+      "target_table": "consolidation_state",
+      "source_url": "derived",
+      "artifact_path": "open-data",
+      "artifact_sha256": null,
+      "artifact_etag": null,
+      "artifact_last_modified": null,
+      "artifact_bytes": null,
+      "download_status": "derived",
+      "rows_staged": 404023,
+      "inserted": 429,
+      "updated": 0,
+      "unchanged": 403594,
+      "missing_in_source": 0,
+      "table_total_after": 404023,
+      "delta_vs_prev_total": 0,
+      "started_at": "2027-01-01T20:16:35.839Z",
+      "finished_at": "2027-01-01T20:17:11.411Z",
+      "status": "completed",
+      "limitations": [],
+      "notes": {
+        "shards": 41,
+        "totalBytes": 5534438418,
+        "indexCid": "QmXJ8VuaD12ExAeDZv3CNKXPTrTmjB6pog7CMvQVU9ttVo",
+        "manifestCid": "QmfYm96MPXC5hEnH1hJD8iso8SFHdCfVa1ourvwr4tJwSm",
+        "ms": 26305,
+        "limit": null,
+        "since": "changed"
+      },
+      "error": null
+    }
+  ],
+  "limitations": [],
+  "totals": {
+    "consolidation_state": 404023,
+    "totalBytes": 5534438418,
+    "shards": 41
+  },
+  "artifacts": {
+    "openData": {
+      "outDir": "/home/runner/work/oracle-property-intelligence-platform-pipeline-duval-fl/oracle-property-intelligence-platform-pipeline-duval-fl/.data/artifacts/publish/duval/open-data",
+      "indexCid": "QmXJ8VuaD12ExAeDZv3CNKXPTrTmjB6pog7CMvQVU9ttVo",
+      "manifestCid": "QmfYm96MPXC5hEnH1hJD8iso8SFHdCfVa1ourvwr4tJwSm",
+      "propertyCount": 404023,
+      "totalBytes": 5534438418,
+      "shards": 41
+    },
+    "queryTable": {
+      "path": "query-table.parquet",
+      "rows": 404023,
+      "bytes": 51559074,
+      "sha256": "e0335331ddde454d010f1c53989af52dfb8a391f1c046238d4baad803e1a9e75",
+      "cid": "QmTVofEMiYTWKNGi71xd5nFYXJH37Z4U4414gjPhX1SjDs",
+      "cidV1": "bafybeicmuled25lfgsqtqoe5zi2tczq65bgjibink35cfn3ysppqx456pi",
+      "validationOk": true,
+      "problems": [],
+      "propertyCidFilled": 404023
+    }
+  },
+  "error": null
+}
